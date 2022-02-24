@@ -114,8 +114,10 @@
 <br />
 
 ### **Stack Version 🥤**
+
 ```
 [Common]
+
 - node 
   v16.14.0
 
