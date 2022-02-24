@@ -1,4 +1,6 @@
-### **커밋 메시지 ✉️** 
+<br />
+
+### **커밋 메시지 🥪** 
 
 1. 제목과 본문을 빈 행으로 구분.
 2. 제목은 영문 기준 50자 본문은 72자로 제한 (한글가능).
@@ -13,7 +15,7 @@
 
 <br />
 
-### **commit rule 🛠**
+### **commit rule 🍕**
 
 - Feat : 새로운 기능 추가
 - Fix : 버그 수정, 기능 수정
@@ -23,15 +25,17 @@
 - Remove : 파일 또는 코드, 리소스 제거
 - Resource : 이미지 리소스, prefab 등의 코드와 상관없는 리소스 추가
 - Chore: 빌드 업무 수정, 패키지 매니저 수정, 그 외 자잘한 것 수정 (예: package.json, gitignore 수정) 
+- 언어: 한글 
 
-* 언어: 한글
-[Action] #[이슈번호] [task title] + [optional message]
+   [Action] #[이슈번호] [task title] + [optional message] = `[Feat] #5321 로그인 기능구현`
 
-`[Feat] #5321 로그인 기능구현`
+<br />
 
 ---
 
-### **Git 규칙 🥸**
+<br />
+
+### **Git 규칙 🍔**
 
 - 새로운 기능은 새로운 feature 브랜치(branch)에서 작업
 - dev에서 브랜치 생성
@@ -49,17 +53,16 @@
 
 <br />
 
-### **PR 규칙 👨🏻‍💻**
+### **PR 규칙 🍟**
 
 - 새로운 모듈 설치시 PR message에 반드시 기재
 - PR 올리기전에 branch 반드시 확인
 - PR 올릴 경우 팀원들에게 공유
 - PR 올릴 때 issue 카드 링크해서 작성
 - 팀원에게 코드 리뷰 받은 뒤 본인이 merge
+- 언어: 한글 
 
-* 언어: 한글
-[Action] #[이슈번호] [task title] + [optional message]
-`[Feat] #5321 로그인 기능구현`
+  [Action][이슈번호] [task title] + [optional message] = `[Feat] #5321 로그인 기능구현`
 
 <br />
 
@@ -67,7 +70,7 @@
 
 <br />
 
-### **이름 규칙**
+### **이름 규칙 🌭**
 
 - 변수 이름 : Camel-case
 
@@ -84,11 +87,11 @@
 
 <br />
 
-### **Stack Version**
+### **Stack Version 🥤**
 ```
 [Common]
 - node 
-  v16.13.0
+  v16.14.0
 - npm 
-  v8.1.0
+  v8.3.1
 ```
